@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Muhammad Hanzalla | Web Developer Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">Muhammad Hanzalla</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="theme-switch-wrapper">
+        <span class="theme-label">🌓 Light/Dark</span>
+        <label class="theme-switch">
+          <input type="checkbox" id="themeToggleCheckbox">
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <section id="home">
+      <div class="container hero">
+        <div class="hero-content">
+          <div class="badge">✨ Full-Stack Developer & Creative Coder</div>
+          <h1>Building digital experiences<br> with precision & flair</h1>
+          <p>I'm Hanzalla — I craft high-performance, responsive web apps with modern frameworks. Let's turn ideas into interactive reality.</p>
+          <div class="btn-group">
+            <a href="#projects" class="btn-primary">View projects →</a>
+            <a href="#contact" class="btn-outline">Let's connect</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="code-card">
+            <pre>
+<span style="color: var(--accent);">const</span> <span style="color: var(--text-primary);">developer</span> = {
+  name: <span style="color: #86efac;">"Muhammad Hanzalla"</span>,
+  stack: [<span style="color: #facc15;">"Html"</span>, <span style="color: #facc15;">"CSS"</span>, <span style="color: #facc15;">"JavaScript"</span>, <span style="color: #facc15;">"PHP"</span>],
+  passion: <span style="color: #86efac;">"building attractive websites"</span>,
+  <span style="color: var(--accent);">innovate</span>: () => <span style="color: #f472b6;">new Projects()</span>
+};
+<span style="color: var(--accent);">console</span>.<span style="color: #c084fc;">log</span>(<span style="color: #86efac;">"⚡ always shipping"</span>);
+            </pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION - PURE HTML, no JS generation -->
+    <section id="projects">
+      <div class="container section">
+        <h2 class="section-title fade-up">📁 Featured projects</h2>
+        <div class="projects-grid">
+          
+          <!-- Project 1 - Portfolio -->
+          <div class="project-card fade-up">
+            <div class="project-img">
+              <span>Visit The Website</span>
+            </div>
+            <div class="project-info">
+              <h3>Personal Portfolio</h3>
+              <p>Attractive & beautiful portfolio</p>
+              <div class="tech-stack">
+                <span class="tech">Html-5</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+              </div>
+              <a href="https://hanzala222.github.io/PWH/" class="project-link" target="_blank">Explore case study →</a>
+            </div>
+          </div>
+
+          <!-- Project 2 - Al-haramen -->
+          <div class="project-card fade-up">
+            <div class="project-img">
+              <span>💰</span>
+            </div>
+            <div class="project-info">
+              <h3>Al-haramen Fresh Products</h3>
+              <p>An e-commerce website</p>
+              <div class="tech-stack">
+                <span class="tech">Html</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+                <span class="tech">PHP</span>
+              </div>
+              <a  class="project-link" target="_blank"> Contact For More Info: </a>
+            </div>
+          </div>
+
+          <!-- Project 3 - Tic Tac Toe -->
+          <div class="project-card fade-up">
+            <div class="project-img">
+              <span>Visit The Game</span>
+            </div>
+            <div class="project-info">
+              <h3>Tic Tac Toe</h3>
+              <p>Simple Tic Tac Toe Game</p>
+              <div class="tech-stack">
+                <span class="tech">Html</span>
+                <span class="tech">CSS</span>
+                <span class="tech">JavaScript</span>
+              </div>
+              <a href="https://hanzala222.github.io/tictactoe.github.io/" class="project-link" target="_blank">Explore case study →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container section">
+        <h2 class="section-title fade-up">⚙️ Tech arsenal & expertise</h2>
+        <div class="skills-flex fade-up">
+          <span class="skill-tag">Html-5</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">PHP</span>
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">GitHub</span>
+        </div>
+        <div class="about-text fade-up" style="margin-top: 3rem;">
+          <p>🌟 I'm a web developer obsessed with clean code, micro-interactions, and pixel-perfect design. Over 1+ years of experience building web apps, creative portfolios, and e‑commerce platforms. I merge backend with frontend artistry to deliver unforgettable digital products.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container section">
+        <h2 class="section-title fade-up">📬 Let's collaborate</h2>
+        <div class="about-text fade-up" style="margin-bottom: 2rem;">
+          <p>Have an exciting project? Let's bring your vision to life. Reach out via email or socials — I reply within 24h.</p>
+        </div>
+        <div class="btn-group fade-up">
+          <a href="mailto:muhammadhanzalakhan222@gmail.com" class="btn-primary">✉️ muhammadhanzalakhan222@gmail.com</a>
+          <a href="https://facebook.com/muhammad.hanzala.611443" class="btn-outline">Facebook</a>
+          <a href="https://wa.me/923366675375" class="btn-outline">Whatsapp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Muhammad Hanzalla — code & creativity. All rights reserved.</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Theme Toggle Logic (Light/Dark) - only theme management, no project generation
+    const themeToggleCheckbox = document.getElementById('themeToggleCheckbox');
+    // Check local storage or system preference
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'light') {
+      document.body.classList.add('light');
+      themeToggleCheckbox.checked = true;
+    } else if (savedTheme === 'dark') {
+      document.body.classList.remove('light');
+      themeToggleCheckbox.checked = false;
+    } else {
+      // Check system preference
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (!prefersDark) {
+        document.body.classList.add('light');
+        themeToggleCheckbox.checked = true;
+        localStorage.setItem('theme', 'light');
+      } else {
+        document.body.classList.remove('light');
+        themeToggleCheckbox.checked = false;
+        localStorage.setItem('theme', 'dark');
+      }
+    }
+
+    function setTheme(isLight) {
+      if (isLight) {
+        document.body.classList.add('light');
+        localStorage.setItem('theme', 'light');
+      } else {
+        document.body.classList.remove('light');
+        localStorage.setItem('theme', 'dark');
+      }
+    }
+
+    themeToggleCheckbox.addEventListener('change', (e) => {
+      setTheme(e.target.checked);
+    });
+
+    // Intersection Observer for fade-up animations
+    function observeFadeElements() {
+      const fadeElements = document.querySelectorAll('.fade-up');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('appear');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -20px 0px" });
+      fadeElements.forEach(el => observer.observe(el));
+    }
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const href = this.getAttribute('href');
+        if (href === "#" || href === "") return;
+        const target = document.querySelector(href);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Update footer year and trigger animations
+    window.addEventListener('DOMContentLoaded', () => {
+      observeFadeElements();
+      const footerYear = document.querySelector('footer p');
+      if (footerYear) {
+        footerYear.innerHTML = `© ${new Date().getFullYear()} Muhammad Hanzalla — code & creativity. All rights reserved.`;
+      }
+    });
+
+    // Minor re-run for any dynamically added content (none, but safety for cards)
+    setTimeout(() => {
+      const cards = document.querySelectorAll('.project-card');
+      cards.forEach(card => {
+        if (!card.classList.contains('appear')) {
+          const obs = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('appear');
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.2 });
+          obs.observe(card);
+        }
+      });
+    }, 100);
+
+    console.log("%c👨‍💻 Portfolio with Light/Dark Mode | Projects in pure HTML", "color: #3b82f6; font-size: 14px; font-weight: bold;");
+  </script>
+</body>
+</html>
